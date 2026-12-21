@@ -7,6 +7,18 @@ packages:
   gitUrl: https://github.com/santhu736852
   gitUsername: santhu736852
   gitBranch: main
+- name: Package2
+  gitServerName: GH_SK_Shared
+  gitUrl: https://github.com/santhu736852
+  gitUsername: santhu736852
+  gitBranch: main
+services:
+- serviceName: project.flow_externalgit.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: FLOW_ExternalGitProject
+    version: "1.0"
+  - name: Package2
+    version: "1.0"
 configurationVariables:
   jdbcfunc.SAPTxStore.failFastMode: false
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
