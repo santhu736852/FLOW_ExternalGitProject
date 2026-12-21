@@ -11,7 +11,7 @@ packages:
   gitServerName: GH_SK_Shared
   gitUrl: https://github.com/santhu736852
   gitUsername: santhu736852
-  gitBranch: main
+  gitBranch: Branch30
 services:
 - serviceName: project.flow_externalgit.streaming.connections:EmbeddedMessaging
   packages:
