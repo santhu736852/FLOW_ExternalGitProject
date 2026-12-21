@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">streamingAccount</value>
+  <value name="node_nsName">project.flow_externalgit.streaming.connections:EmbeddedMessaging</value>
+  <value name="node_pkg">FLOW_ExternalGitProject</value>
+  <value name="is_public">false</value>
+  <value name="assetId">FLOW_ExternalGitProject.project.flow_externalgit.streaming.connections:EmbeddedMessaging</value>
+  <value name="connectionName">EmbeddedMessaging</value>
+  <value name="description">This is the default embedded messaging account</value>
+  <value name="providerURI">nhp://stage00-test776060-um-0.int-test776060.svc.cluster.local:9000/</value>
+  <value name="providerType">Universal Messaging</value>
+  <value name="clientId">EMee1330d0787c4c8991fad0deb8fc8d28</value>
+  <value name="securityProtocol"></value>
+  <value name="keystoreAlias"></value>
+  <value name="keystoreKeyAlias"></value>
+  <value name="truststoreAlias"></value>
+  <value name="additionalProperties">streaming.connection.factory=embeddedMessaging</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Santhosh.K8@ibm.com</value>
+    <value name="modifiedBy">Santhosh.K8@ibm.com</value>
+    <value name="createdDate">2026-12-21T06:54:38.314254339Z</value>
+    <value name="lastModifiedDate">2026-12-21T06:54:38.314254339Z</value>
+  </record>
+</Values>
