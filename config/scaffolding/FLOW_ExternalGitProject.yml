@@ -1,24 +1,24 @@
-version: "1.0"
+configurationVariables:
+  jdbcfunc.SAPTxStore.failFastMode: 'false'
+  jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
 info:
   model: int-scaffold
 packages:
-- name: FLOW_ExternalGitProject
+- gitBranch: main
   gitServerName: GH_SK_Shared
   gitUrl: https://github.com/santhu736852
   gitUsername: santhu736852
-  gitBranch: main
-- name: Package2
+  name: FLOW_ExternalGitProject
+- gitBranch: main
   gitServerName: GH_SK_Shared
   gitUrl: https://github.com/santhu736852
   gitUsername: santhu736852
-  gitBranch: main
+  name: Package2
 services:
-- serviceName: project.flow_externalgit.streaming.connections:EmbeddedMessaging
-  packages:
+- packages:
   - name: FLOW_ExternalGitProject
-    version: "1.0"
+    version: 1.1.1
   - name: Package2
-    version: "1.0"
-configurationVariables:
-  jdbcfunc.SAPTxStore.failFastMode: false
-  jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
+    version: '1.0'
+  serviceName: project.flow_externalgit.streaming.connections:EmbeddedMessaging
+version: '1.0'
